@@ -1,8 +1,5 @@
 **JESS - JSON Extended Structural Schemas** Version 0.0.1.14
 
----
-[This wiki is being migrated from another service and some links may not yet work properly.]
-
 **Table of Contents**  
 
 - [JESS Wiki Pages](#jess-wiki-pages)
@@ -53,7 +50,7 @@
 
 * [The JESS.jq module and the JESS validation script](https://github.com/pkoppstein/jess/wiki/The%20JESS.jq%20module%20and%20the%20JESS%20validation%20script)
 
-* [Case Study - near_earth_asteroids.json: from inference to verification](https://github.com/jess/wiki/Case%20Study%20-%20near_earth_asteroids.json:%20from%20inference%20to%20verification)
+* [Case Study: from inference to verification](https://github.com/pkoppstein/JESS/wiki/Case-Study:-from-inference-to-verification)
 
 ---
 
