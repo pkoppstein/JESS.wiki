@@ -1,5 +1,3 @@
-## Case Study - near_earth_asteroids.json: from inference to verification
-
 Here is an example JSON document taken from the wild:
 
     curl -so near_earth_asteroids.json  https://data.nasa.gov/resource/2vr3-k9wn.json
