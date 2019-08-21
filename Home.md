@@ -1,7 +1,49 @@
 **JESS - JSON Extended Structural Schemas** Version 0.0.1.14
 
 ---
-[This wiki is being migrated from another service and some hyperlinks may not have been updated.]
+[This wiki is being migrated from another service and some links may not yet work properly.]
+
+**Table of Contents**  
+
+- [JESS Wiki Pages](#jess-wiki-pages)
+- [Introduction](#introduction)
+  - [Rationale](#rationale)
+    - [Additional goals](#additional-goals)
+  - [Caveats](#caveats)
+  - [Prerequisites](#prerequisites)
+  - [Notation](#notation)
+- [Structural Schemas](#structural-schemas)
+    - [Examples from the wild](#examples-from-the-wild)
+- [Nullable and non-nullable modes](#nullable-and-non-nullable-modes)
+- [String-defined Types](#string-defined-types)
+  - [Regex-defined Types](#regex-defined-types)
+- [Extensions](#extensions)
+  - [Conjunction Constraints](#conjunction-constraints)
+  - [Object-defined Constraints](#object-defined-constraints)
+  - [Pipelines](#pipelines)
+    - [Array-defined pipelines](#array-defined-pipelines)
+    - [Pipeline Primitives](#pipeline-primitives)
+      - [jq built-ins](#jq-built-ins)
+      - [JESS-defined primitives](#jess-defined-primitives)
+      - [Trailing `[]`](#trailing-)
+      - [Notes](#notes)
+  - [Illustrations](#illustrations)
+    - [2x2 numeric matrices](#2x2-numeric-matrices)
+    - [nxn matrices of 0s and 1s](#nxn-matrices-of-0s-and-1s)
+    - [Specifying JSON Objects](#specifying-json-objects)
+    - [Specifying Within-Document Referential Integrity Constraints](#specifying-within-document-referential-integrity-constraints)
+  - [Customization](#customization)
+  - [Modularity](#modularity)
+  - [Metadata and Versioning](#metadata-and-versioning)
+- [JESS Syntax Summary](#jess-syntax-summary)
+- [Examples](#examples)
+- [APPENDIX 1: "getpath"](#appendix-1-getpath)
+- [APPENDIX 2: Constraint Object Semantics](#appendix-2-constraint-object-semantics)
+  - [Conditional Constraints](#conditional-constraints)
+    - ["ifcond", "thencond", and "elsecond"](#ifcond-thencond-and-elsecond)
+  - [Formal Semantics of Conditional Constraints](#formal-semantics-of-conditional-constraints)
+- [Wiki features](#wiki-features)
+  - [Syntax highlighting](#syntax-highlighting)
 
 ---
 
@@ -9,9 +51,9 @@
 
 * [Home](https://github.com/pkoppstein/JESS/wiki/Home) - this page
 
-* [The JESS.jq module and the JESS validation script](https://bitbucket.org/pkoppstein/jess/wiki/The JESS.jq module and the JESS validation script)
+* [The JESS.jq module and the JESS validation script](https://github.com/pkoppstein/jess/wiki/The%20JESS.jq%20module%20and%20the%20JESS%20validation%20script)
 
-* [Case Study - near_earth_asteroids.json: from inference to verification](https://bitbucket.org/pkoppstein/jess/wiki/Case%20Study%20-%20near_earth_asteroids.json:%20from%20inference%20to%20verification)
+* [Case Study - near_earth_asteroids.json: from inference to verification](https://github.com/jess/wiki/Case%20Study%20-%20near_earth_asteroids.json:%20from%20inference%20to%20verification)
 
 ---
 
@@ -1077,37 +1119,23 @@ For clarity:
 
 # Wiki features
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. 
 
-The wiki itself is actually a mercurial repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
-
-Go ahead and try:
-
-```
-$ hg clone https://pkoppstein@bitbucket.org/pkoppstein/jess/wiki
-```
+The wiki itself is actually a Git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. 
 
 Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
 
 ## Syntax highlighting
 
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+You can also highlight snippets of text.  Here's an example of some Python code:
 
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
+```python
 
 def wiki_rocks(text):
     formatter = lambda t: "funky"+t
     return formatter(text)
 ```
 
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+See https://help.github.com/en/articles/creating-and-highlighting-code-blocks
 
